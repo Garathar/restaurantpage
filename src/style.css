@@ -1,0 +1,127 @@
+body{
+    margin: 0;
+}
+
+html{
+    background-image: url(./img/philipp-upR8raSXvwg-unsplash.jpg);
+    background-size: cover;
+    min-height: 100vh;
+    min-width: 100vw;
+    overflow-x: hidden;
+}
+
+header{
+    background-color: greenyellow;
+    margin: 0 0 45px 0;
+    height: 50px;
+}
+footer{
+    background-color: greenyellow;
+    height: 50px;
+    align-content: center;
+    margin-top: 45px;
+}
+footer>ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+footer>ul>li{
+    flex: 1;
+}
+.imgLink{
+    color: black;
+    font-size: 12px;
+    text-decoration: none;
+}
+nav>ul{
+    display: flex;
+    margin: 0 auto;
+    width: 380px;
+    justify-content: center;
+    gap: 30px;
+}
+nav>ul>li{
+    display: flex;
+    list-style-type: none;
+    padding: 25px;
+    height: 0;
+    align-items: center;
+}
+
+nav>ul>li>p{
+    margin: 0;
+}
+
+nav>ul>li:hover{
+    background-color: green;
+    cursor: pointer;
+}
+
+.fox{
+    width: 50px;
+    visibility: hidden;
+}
+
+.fox.active{
+    visibility: visible;
+}
+/*nav>button{
+    border: none;
+    background-color: transparent;
+    height: 20px;
+}
+nav>button:hover{
+    background-color: green;
+    cursor: pointer;
+}*/
+
+
+.main-container{
+    background-color: greenyellow;
+    border-radius: 30px;
+    max-width: 810px;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    margin: 0 auto;
+}
+
+.container>p{
+    margin: 0;
+    text-align: center;
+}
+
+.container>h3{
+    padding-left: 42px;
+    margin: 0;
+    font-size: 25px;
+}
+
+.container{
+    margin: 30px  auto 0;
+    border: solid 8px orangered;
+    border-radius: 10px;
+    background-color: white;
+    width: 450px;
+    height: 225;
+    padding: 20px;
+}
+
+.heading.outer{
+    margin: 0 auto;
+    background-color: orangered;
+    padding: 20px;
+    clip-path: polygon(0 0,10% 31%, 0 60%, 17% 90%, 83% 90%, 100% 60%, 90% 31%, 100% 0, 80% 10%, 20% 10%);
+}
+.heading> div.container{
+    margin: 0;
+    background-color: white;
+    box-sizing: border-box;
+    text-align: center;
+    width: auto;
+    padding: 20px;
+    clip-path: polygon(6% 6%,12% 26%, 3% 63%, 15% 90%,50% 94%, 85% 90%, 97% 63%, 88% 26%, 94% 6%, 80% 12%, 20% 12%);
+}
